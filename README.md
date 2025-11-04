@@ -10,3 +10,8 @@ Before that, Jeremy yap on the learning DL differently which means we won't get 
 I will definitely look into my the books he recommend including the main book too.
 
 This is it for now.
+
+
+Day 2:
+
+I got distracted by ml courses on X once again but then I have to keep my promise.
